@@ -89,11 +89,3 @@ Use a better base model: Consider a model pre-trained for Persian language tasks
 Optimize LoRA settings: Increase r (LoRA rank) to 32 or higher, and test different combinations of other hyperparameters (e.g., learning rate, batch size).
 Improve dataset quality: Ensure the dataset contains diverse examples, well-formatted prompts, and high-quality Persian text.
 Increase training epochs: Three epochs may not be sufficient for a meaningful fine-tuning on your dataset.
-License
-
-You can save this content as a file named README.md and upload it to your GitHub repository. Let me know if you’d like help with any additional content or restructuring!
-
-
-
-
-
